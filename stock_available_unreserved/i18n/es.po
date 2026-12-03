@@ -89,8 +89,8 @@ msgstr "Stock A Mano (No Reservado)"
 #. module: stock_available_unreserved
 #: model_terms:ir.ui.view,arch_db:stock_available_unreserved.product_form_view_procurement_button
 #: model_terms:ir.ui.view,arch_db:stock_available_unreserved.product_template_form_view_procurement_button
-msgid "Unreserved"
-msgstr "No reservado"
+msgid "Available"
+msgstr "Disponible"
 
 #. module: stock_available_unreserved
 #: model_terms:ir.ui.view,arch_db:stock_available_unreserved.product_template_kanban_stock_view
