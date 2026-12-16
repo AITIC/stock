@@ -19,7 +19,7 @@
 ##############################################################################
 {
     'name': 'Stock UX',
-    'version': "17.0.1.10.1",
+    'version': "17.0.1.10.2",
     'category': 'Warehouse Management',
     'sequence': 14,
     'summary': '',
